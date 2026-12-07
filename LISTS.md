@@ -1,4 +1,4 @@
-# YouTube Learning Lists — 2026-11
+# YouTube Learning Lists — 2026-12
 
 Six balanced playlists for a curious 10-year-old. Each has 12 hand-curated topics.
 
